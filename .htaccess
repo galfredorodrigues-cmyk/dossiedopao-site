@@ -1,0 +1,4 @@
+# Hostinger: se /img/arquivo não existir (imagens extraídas soltas na raiz), entrega /arquivo.
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^img/(.+)$ /$1 [L]
