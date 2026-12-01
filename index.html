@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dossiê do Pão | Pão sem glúten, sem lactose e sem açúcar que dá certo</title>
-<meta name="description" content="50 pães sem glúten, sem lactose e sem açúcar com o Método Mix-Mestre. Macio, com casquinha, e ninguém na mesa percebe a diferença.">
-<meta property="og:title" content="Dossiê do Pão: o pão quentinho voltou">
-<meta property="og:description" content="50 pães sem glúten, sem lactose e sem açúcar que dão certo na primeira vez.">
+<title>Dossiê do Pão | Pão caseiro sem açúcar para quem tem diabetes</title>
+<meta name="description" content="Diabetes tirou o pão da sua mesa? 50 pães caseiros sem açúcar com o Mix-Mestre: farinha integral, grão-de-bico e fibras, com ingredientes de mercado comum.">
+<meta property="og:title" content="Dossiê do Pão: o pão pode voltar para a sua mesa">
+<meta property="og:description" content="50 pães caseiros sem açúcar, feitos com farinha integral, grão-de-bico e fibras.">
 <meta property="og:image" content="img/capa.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
@@ -47,6 +47,7 @@
   .barra { position: sticky; top: 0; z-index: 9; background: rgba(14,10,7,.9); backdrop-filter: blur(6px); border-bottom: 1px solid var(--linha); }
   .barra .wrap { display: flex; justify-content: space-between; align-items: center; height: 44px; color: var(--cinza); }
   .barra b { color: var(--am); }
+  .aviso-topo { position: relative; z-index: 10; background: var(--am); color: #111; text-align: center; font-weight: 900; font-size: 14px; padding: 8px 12px; line-height: 1.3; }
   @media (min-width: 900px) {
     .hero .wrap { max-width: 1080px; display: grid; grid-template-columns: 1.15fr .85fr; column-gap: 48px; align-items: center; text-align: left; }
     .hero .wrap > * { grid-column: 1; }
@@ -248,51 +249,52 @@
     .compara { font-size: 12.5px; } .compara th, .compara td { padding: 9px 6px; } .compara th { font-size: 9.5px; } }
 </style>
 </head>
-<body>
+<body data-pixel="vendas">
+<div class="aviso-topo">Para quem tem diabetes ou cozinha para quem tem</div>
 <div class="forno" aria-hidden="true"><div class="brasa"></div><i class="vapor v1"></i><i class="vapor v2"></i><i class="vapor v3"></i><canvas id="farelos"></canvas></div>
 
 <div class="barra"><div class="wrap mono"><span>Arquivo 01 · Confidencial</span><span><b>●</b> Dossiê do Pão</span></div></div>
 
 <!-- ATENÇÃO -->
 <header class="hero"><div class="wrap">
-  <div class="mono kick">Sem glúten · Sem lactose · Sem açúcar</div>
-  <h1>Seu pão sem glúten sai solado? <em>O problema não é você. É a farinha.</em></h1>
-  <p class="sub">Com 1 mix caseiro de mercado comum, você faz pão macio, que cresce, com casquinha, e que <b>ninguém na mesa percebe</b> que é sem glúten, sem lactose e sem açúcar.</p>
+  <div class="mono kick">Pão caseiro · Sem açúcar · 50 receitas</div>
+  <h1>Diabetes tirou o pão da sua mesa? <em>Ele pode voltar, sem açúcar e feito em casa.</em></h1>
+  <p class="sub">Com 1 mix caseiro de <b>farinha integral, grão-de-bico e fibras</b>, comprado no mercado comum, você faz pão macio, com casquinha e sem açúcar. E ainda sem glúten e sem lactose, para <b>a família inteira comer o mesmo pão</b>.</p>
   <div id="vsl"><div class="vsl-caixa">
-    <video id="vsl-video" src="vsl.mp4" poster="img/vsl-capa.jpg" playsinline muted autoplay loop preload="metadata" aria-label="Vídeo: por que o seu pão sem glúten sai solado"></video>
+    <video id="vsl-video" src="vsl.mp4" poster="img/vsl-capa.jpg" playsinline muted autoplay loop preload="metadata" aria-label="Vídeo: o pão pode voltar para a sua mesa"></video>
     <button class="som" id="vsl-som" type="button">🔊 Toque para ouvir</button>
   </div></div>
   <div class="selos mono"><span class="selo"><b data-conta="50">50</b> pães</span><span class="selo"><b data-conta="5">5</b> níveis</span><span class="selo">+<b data-conta="4">4</b> anexos</span></div>
-  <a class="btn btn-leitura" href="#entenda">POR QUE MEU PÃO SAI SOLADO? <span class="desce">↓</span><small>Abra o dossiê · leitura de 3 minutos</small></a>
+  <a class="btn btn-leitura" href="#entenda">POR QUE O PÃO DIET NÃO RESOLVE? <span class="desce">↓</span><small>Abra o dossiê · leitura de 3 minutos</small></a>
   <div class="confia"><span>Ingredientes de mercado comum</span><span>Sem batedeira</span><span>Sem farinha de amêndoas</span></div>
 </div></header>
-<div class="faixa" aria-hidden="true"><div class="faixa-trilho"><span>SEM GLÚTEN</span><b>✦</b><span>SEM LACTOSE</span><b>✦</b><span>SEM AÇÚCAR</span><b>✦</b><span>50 PÃES</span><b>✦</b><span>1 MIX SÓ</span><b>✦</b><span>DÁ CERTO NA PRIMEIRA</span><b>✦</b><span>SEM GLÚTEN</span><b>✦</b><span>SEM LACTOSE</span><b>✦</b><span>SEM AÇÚCAR</span><b>✦</b><span>50 PÃES</span><b>✦</b><span>1 MIX SÓ</span><b>✦</b><span>DÁ CERTO NA PRIMEIRA</span><b>✦</b></div></div>
+<div class="faixa" aria-hidden="true"><div class="faixa-trilho"><span>SEM AÇÚCAR</span><b>✦</b><span>FARINHA INTEGRAL</span><b>✦</b><span>GRÃO-DE-BICO E FIBRAS</span><b>✦</b><span>50 PÃES</span><b>✦</b><span>1 MIX SÓ</span><b>✦</b><span>SEM GLÚTEN E SEM LACTOSE</span><b>✦</b><span>SEM AÇÚCAR</span><b>✦</b><span>FARINHA INTEGRAL</span><b>✦</b><span>GRÃO-DE-BICO E FIBRAS</span><b>✦</b><span>50 PÃES</span><b>✦</b><span>1 MIX SÓ</span><b>✦</b><span>SEM GLÚTEN E SEM LACTOSE</span><b>✦</b></div></div>
 
 <!-- a dor -->
 <section id="entenda"><div class="wrap">
   <div class="mono kick">Você conhece essa cena</div>
-  <h2>O pão cresce bonito no forno. <em>Na hora de cortar...</em></h2>
-  <p class="cena">...está pesado, úmido por dentro, ou esfarela inteiro na tábua. Você gastou farinha de arroz, polvilho, psyllium, ovos, uma tarde inteira. E aí vem a vontade de desistir: ou volta para o pão de padaria, ou fica sem pão.</p>
-  <p>Enquanto isso, a família come o pão "normal" e você come <b>o seu pão diferente</b>, separado, no canto da mesa.</p>
-  <p>A maioria das receitas da internet tem um defeito escondido: <b>cada uma usa uma mistura de farinhas diferente.</b> Cada mistura absorve água de um jeito e cresce de um jeito. Você nunca "pega a mão", porque a mão muda a cada receita.</p>
+  <h2>Veio o diagnóstico. <em>E a primeira coisa que você ouviu foi: corta o pão.</em></h2>
+  <p class="cena">Aí o café da manhã virou ovo e café puro. Do seu lado, a família come pão quentinho, e você fica só olhando.</p>
+  <p>Você tentou o pão "diet" do mercado: <b>caro</b>, seco, e quando foi ler o rótulo, a base era farinha refinada. Tentou receita da internet: cada uma com uma mistura de farinhas diferente, e o pão saiu pesado ou esfarelando.</p>
+  <p>E no fundo fica o medo de errar: <b>será que esse pão pode? Quanto eu posso comer?</b> Na dúvida, você come separado, no canto da mesa. Ou não come.</p>
 </div></section>
 
 <!-- INTERESSE: revelações -->
 <section><div class="wrap">
   <div class="mono kick">Arquivo 00 · O que não te contam</div>
-  <h2>Antes da receita, <em>a verdade sobre o pão que você compra.</em></h2>
+  <h2>Antes da receita, <em>a verdade sobre o pão "diet" que você compra.</em></h2>
   <div class="revela"><div class="ok mono">Verificado</div><div class="mono kick">Revelação 01</div>
-    <h3>O pão "sem glúten" do mercado pode pesar no açúcar do sangue.</h3>
-    <p>Pesquisadores analisaram pães sem glúten vendidos no Brasil: <b>6 de cada 8</b> feitos com farinhas refinadas tinham índice glicêmico alto. A base de amido refinado é o problema.</p>
-    <div class="fonte mono">Fonte: Romão et al., Nutrients, 2020.</div></div>
-  <div class="revela"><div class="ok mono">Verificado</div><div class="mono kick">Revelação 02</div>
-    <h3>"Integral" no pacote nem sempre quis dizer integral.</h3>
-    <p>Só desde 2022 a Anvisa exige pelo menos 30% de ingrediente integral, e a porcentagem escrita no rótulo, para um pão se chamar integral.</p>
-    <div class="fonte mono">Fonte: Anvisa, RDC 493/2021 e RDC 712/2022.</div></div>
-  <div class="revela"><div class="ok mono">Verificado</div><div class="mono kick">Revelação 03</div>
     <h3>"Sem açúcar" não quer dizer "sem carboidrato".</h3>
     <p>Para a Sociedade Brasileira de Diabetes, pão é carboidrato, e o que conta são os gramas da porção, não a palavra "diet" na embalagem.</p>
     <div class="fonte mono">Fonte: SBD, Manual de Contagem de Carboidratos.</div></div>
+  <div class="revela"><div class="ok mono">Verificado</div><div class="mono kick">Revelação 02</div>
+    <h3>Tirar o açúcar não basta: o que pesa é a farinha.</h3>
+    <p>Pesquisadores analisaram pães sem glúten vendidos no Brasil: <b>6 de cada 8</b> feitos com farinhas refinadas tinham índice glicêmico alto. Muito pão "especial" de mercado tem justamente essa base de amido refinado.</p>
+    <div class="fonte mono">Fonte: Romão et al., Nutrients, 2020.</div></div>
+  <div class="revela"><div class="ok mono">Verificado</div><div class="mono kick">Revelação 03</div>
+    <h3>"Integral" no pacote nem sempre quis dizer integral.</h3>
+    <p>Só desde 2022 a Anvisa exige pelo menos 30% de ingrediente integral, e a porcentagem escrita no rótulo, para um pão se chamar integral.</p>
+    <div class="fonte mono">Fonte: Anvisa, RDC 493/2021 e RDC 712/2022.</div></div>
 </div></section>
 
 <!-- DESEJO: o método -->
@@ -322,7 +324,7 @@
     <figure><img src="img/regua.jpg" alt="Página da Régua do Ponto" loading="lazy"><figcaption class="mono">Régua do Ponto</figcaption></figure>
     <figure><img src="img/receita.jpg" alt="Página de receita" loading="lazy"><figcaption class="mono">Arquivo de receita</figcaption></figure>
   </div>
-  <div class="ponte"><p>Já entendeu por que o seu pão sola? Veja tudo o que vem no Dossiê.</p>
+  <div class="ponte"><p>Já entendeu por que o pão diet não resolve? Veja tudo o que vem no Dossiê.</p>
     <a class="btn" href="#oferta">QUERO VER A OFERTA <span class="desce">↓</span></a></div>
 </div></section>
 
@@ -337,11 +339,11 @@
   </div>
   <p class="ilustra mono">Imagens ilustrativas</p>
   <div class="mesa">
-    <p class="cena">Quem corta glúten, lactose ou açúcar descobre rápido que o mais difícil não é a dieta. É ficar de fora: do café da manhã em família, do lanche das crianças, da pizza de sexta.</p>
+    <p class="cena">Quem recebe o diagnóstico de diabetes descobre rápido que o mais difícil não é a dieta. É ficar de fora: do café da manhã em família, do lanche com os netos, da pizza de sexta.</p>
     <div class="momentos">
       <div class="momento"><span>☕</span><div><b>O cheiro de pão saindo do forno</b> enchendo a casa de manhã, de novo.</div></div>
       <div class="momento"><span>🍞</span><div><b>A casquinha estalando na faca</b> e o miolo macio, que puxa quando você abre.</div></div>
-      <div class="momento"><span>👨‍👩‍👧</span><div><b>Todo mundo comendo o mesmo pão.</b> Ninguém pergunta "esse é o seu?".</div></div>
+      <div class="momento"><span>👨‍👩‍👧</span><div><b>Todo mundo comendo o mesmo pão.</b> Ninguém pergunta "esse é o seu?". E, de quebra, sem glúten e sem lactose para quem mais precisar na casa.</div></div>
       <div class="momento"><span>🍕</span><div><b>A pizza de sexta-feira de volta</b>, sem culpa e sem pão separado no canto.</div></div>
     </div>
     <p>O Dossiê do Pão existe para isso: devolver o pão quentinho para quem achou que tinha perdido ele, com um método que dá certo na sua cozinha, com ingredientes do mercado do bairro.</p>
@@ -351,17 +353,17 @@
 <!-- comparação -->
 <section><div class="wrap">
   <div class="mono kick">Lado a lado</div>
-  <h2>Por que o seu pão <em>vai dar certo agora.</em></h2>
+  <h2>Pão diet do mercado <em>x Pão do Dossiê.</em></h2>
   <div class="vs">
-    <div class="antes"><h3>Do jeito de sempre</h3><ul>
-      <li><small>Base</small>Amidos refinados ou uma mistura diferente por receita</li>
-      <li><small>Açúcar</small>Escondido no rótulo, com 14 nomes</li>
-      <li><small>Deu errado?</small>Você se vira e joga farinha fora</li>
-      <li><small>Custo</small>Pão "especial" todo mês no mercado</li></ul></div>
-    <div class="depois"><h3>Com o Dossiê</h3><ul>
-      <li><small>Base</small>1 Mix-Mestre integral, com leguminosa e fibras</li>
-      <li><small>Açúcar</small>Zero açúcar em todas as receitas</li>
-      <li><small>Deu errado?</small>Mapa do Erro com a causa e o conserto</li>
+    <div class="antes"><h3>Pão diet do mercado</h3><ul>
+      <li><small>Base</small>Muitas vezes farinha e amido refinados</li>
+      <li><small>Rótulo</small>"Diet" na frente, lista longa de ingredientes atrás</li>
+      <li><small>Na mesa</small>Seco, e só você come</li>
+      <li><small>Custo</small>Pacote "especial" toda semana</li></ul></div>
+    <div class="depois"><h3>Pão do Dossiê</h3><ul>
+      <li><small>Base</small>Mix-Mestre de farinha integral, grão-de-bico e fibras</li>
+      <li><small>Rótulo</small>Zero açúcar, e você sabe tudo o que entrou</li>
+      <li><small>Na mesa</small>Macio, com casquinha, a família come junto</li>
       <li><small>Custo</small>3x de R$ 5,52, uma vez só</li></ul></div>
   </div>
 </div></section>
@@ -419,13 +421,14 @@
   <h2>Feito para quem <em>quer o pão de volta.</em></h2>
   <div class="duas">
     <div class="lista sim"><ul>
-      <li>Cortou açúcar, glúten ou lactose (por você ou por alguém da família)</li>
-      <li>Cozinha para um diabético, celíaco ou intolerante em casa</li>
-      <li>Já tentou receita da internet e o pão saiu solado</li>
-      <li>Quer gastar menos que no pão "especial" do mercado</li>
+      <li>Recebeu o diagnóstico de diabetes e ouviu "corta o pão"</li>
+      <li>Cozinha para alguém com diabetes em casa</li>
+      <li>Cansou de pagar caro no pão "diet" do mercado</li>
+      <li>Também tem alguém celíaco ou intolerante à lactose na família</li>
     </ul></div>
     <div class="lista nao"><ul>
-      <li>Procura cura ou tratamento (isso é com o seu médico)</li>
+      <li>Procura cura ou tratamento para o diabetes (isso é com o seu médico)</li>
+      <li>Quer um pão para comer à vontade, sem contar a porção</li>
       <li>Quer comprar pão pronto</li>
       <li>Não pode comer ovos (a maioria das receitas leva)</li>
     </ul></div>
@@ -458,10 +461,11 @@
 <section><div class="wrap">
   <div class="mono kick">Perguntas rápidas</div>
   <h2>Ficou alguma dúvida?</h2>
+  <details><summary>Serve para quem tem diabetes?</summary><p>Foi pensado para isso. As receitas são sem açúcar e feitas com o Mix-Mestre (farinha integral, grão-de-bico e fibras) no lugar do amido refinado. Mas pão sem açúcar ainda tem carboidrato, e as receitas não tiveram o índice glicêmico medido em laboratório: combine a porção com o seu médico ou nutricionista.</p></details>
+  <details><summary>Por que não comprar o pão diet do mercado?</summary><p>Pode comprar, mas leia o rótulo: muitos são feitos com farinha ou amido refinado e custam caro toda semana. Em casa você escolhe a farinha e sabe tudo o que entrou no pão.</p></details>
   <details><summary>Como eu recebo?</summary><p>Logo depois do pagamento você recebe o acesso no e-mail. O Dossiê e os 4 anexos ficam na área de membros, no celular ou no computador, e você pode baixar os PDFs.</p></details>
   <details><summary>Os ingredientes são caros ou difíceis de achar?</summary><p>Não. O Mix-Mestre usa farinha de arroz integral, farinha de grão-de-bico, linhaça, polvilho doce e psyllium, que você encontra no mercado, em loja de produtos naturais ou a granel. Nada de farinha de amêndoas nem importados.</p></details>
   <details><summary>Preciso de batedeira ou máquina de pão?</summary><p>Não. Os níveis 1 e 2 se fazem com garfo, frigideira e liquidificador. Para os pães de fermentação, uma colher e um pouco de paciência resolvem.</p></details>
-  <details><summary>Serve para quem tem diabetes?</summary><p>As receitas são sem açúcar e pensadas com farinha integral, leguminosa e fibras. Mas pão sem açúcar ainda tem carboidrato: combine as porções com o seu médico ou nutricionista.</p></details>
   <details><summary>Serve para celíaco?</summary><p>As receitas não usam glúten. Para celíacos, a segurança também depende da cozinha: ingredientes com "NÃO CONTÉM GLÚTEN" no rótulo e utensílios sem farelo de trigo. O Dossiê explica os cuidados.</p></details>
   <details><summary>Posso parcelar?</summary><p>Sim. No cartão, em até 3x de R$ 5,52. No Pix, R$ 14,90 à vista, com acesso na hora.</p></details>
   <details><summary>Nunca fiz pão. Consigo?</summary><p>Consegue. O nível 1 começa pelo Pão de Caneca em 90 segundos, sem sova e sem esperar crescer. A Régua do Ponto mostra se a massa está certa antes de assar, e o Mapa do Erro diz o que fazer se algo sair diferente.</p></details>
@@ -536,5 +540,6 @@
     document.addEventListener("visibilitychange", function () { if (!document.hidden && !parado) quadro(); });
   })();
 </script>
+<script src="pixel.js"></script>
 </body>
 </html>

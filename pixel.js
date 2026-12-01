@@ -1,0 +1,39 @@
+// Meta Pixel do Dossiê do Pão: "Dossiê 2" (portfólio HER POV, conta de anúncios LOJA MAGIC WOLF).
+// Compras NÃO são disparadas aqui: quem registra Purchase é a Cakto (Produto › Configurar Pixel), com o mesmo ID.
+var PAO_PIXEL_ID = "2350195559105001";
+
+(function () {
+  // Aviso de cookies (LGPD): aparece uma vez por navegador.
+  try {
+    if (!localStorage.getItem("pao-cookies")) {
+      var aviso = document.createElement("div");
+      aviso.setAttribute("role", "region");
+      aviso.setAttribute("aria-label", "Aviso de cookies");
+      aviso.style.cssText = "position:fixed;left:12px;right:12px;bottom:76px;z-index:50;max-width:560px;margin:0 auto;background:#1B140F;color:#F5EEE4;border:1px solid rgba(255,214,150,.25);border-radius:12px;padding:12px 14px;font:14px/1.4 Nunito,system-ui,sans-serif;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)";
+      aviso.innerHTML = '<span style="flex:1">Usamos cookies e o pixel da Meta para medir visitas e melhorar anúncios.</span><button type="button" style="background:#FFC93C;color:#111;border:0;border-radius:8px;padding:8px 14px;font-weight:900;cursor:pointer">Ok</button>';
+      aviso.querySelector("button").onclick = function () { try { localStorage.setItem("pao-cookies", "1"); } catch (e) {} aviso.remove(); };
+      document.body.appendChild(aviso);
+    }
+  } catch (e) {}
+  // código base oficial da Meta (fbevents.js)
+  !function (f, b, e, v, n, t, s) {
+    if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+    if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
+    t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+  }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+
+  fbq("init", PAO_PIXEL_ID);
+  fbq("track", "PageView");
+
+  // Cada página diz o que é em <body data-pixel="vendas|upsell|downsell">.
+  var info = {
+    vendas: { content_name: "Dossiê do Pão", value: 14.90 }
+  }[document.body.getAttribute("data-pixel")];
+  if (info) fbq("track", "ViewContent", { content_name: info.content_name, value: info.value, currency: "BRL" });
+
+  // Clique em qualquer botão que leva ao checkout da Cakto = InitiateCheckout.
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href*="pay.cakto.com.br"]');
+    if (a && info) fbq("track", "InitiateCheckout", { content_name: info.content_name, value: info.value, currency: "BRL" });
+  });
+})();
