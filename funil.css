@@ -45,10 +45,6 @@ cakto-upsell-reject::part(button) { width: 100%; margin-top: 12px; padding: 13px
 .conta { text-align: center; border-color: rgba(46,158,107,.55); }
 .conta-n { font-family: 'Anton', sans-serif; font-size: 58px; line-height: 1; margin: 6px 0 8px; color: var(--texto); }
 .conta-n span { font-size: 24px; color: var(--cinza); margin-left: 4px; }
-.conta-linha { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 16px; }
-.conta-linha div { background: rgba(255,255,255,.04); border: 1px solid var(--linha); border-radius: 10px; padding: 8px 4px; }
-.conta-linha small { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--cinza); }
-.conta-linha .sobra { color: #4fd696; border-color: rgba(46,158,107,.6); }
 .garantia { display: flex; gap: 14px; align-items: center; text-align: left; margin-top: 18px; }
 .selo { flex: none; width: 70px; height: 70px; border-radius: 50%; border: 3px solid var(--am); color: var(--am); display: grid; place-content: center; text-align: center; font-family: 'Anton', sans-serif; font-size: 26px; line-height: 1; }
 .selo span { font-size: 10px; letter-spacing: .15em; }
