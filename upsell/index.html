@@ -10,25 +10,31 @@
 <link rel="stylesheet" href="../funil.css">
 </head>
 <body data-pixel="upsell">
+<!-- Estrutura (pesquisa no YouTube, 01/12): confirma a compra, barra "quase lá", pergunta central, oferta única que soma um resultado novo
+     (sem dizer que o Dossiê está incompleto), benefícios antes dos itens, "imagine", garantia, sim/não. -->
 <div class="passo">Compra aprovada ✓ · Passo 2 de 3: <b>não feche esta página</b></div>
+<div class="progresso" role="progressbar" aria-label="Seu pedido" aria-valuenow="66" aria-valuemin="0" aria-valuemax="100"><i></i></div>
 <div class="wrap">
-  <div class="kick mono">Oferta só desta página</div>
-  <h1>O pão que você vai aprender <em>tem quem compre.</em></h1>
-  <p>Seu Dossiê do Pão já está liberado no seu e-mail. Antes de ir, uma pergunta: quanta gente você conhece que ouviu <b>"corta o pão"</b> e hoje paga caro no pão diet do mercado?</p>
-  <p class="cinza">Pão caseiro sem açúcar, feito com farinha integral, é difícil de achar no bairro. Você está a uma fornada de ter um.</p>
+  <div class="kick mono">Parabéns, seu Dossiê do Pão já está no seu e-mail</div>
+  <h1>Você conhece alguém que também ouviu <em>"corta o pão"</em>?</h1>
+  <p>Um vizinho, uma tia, um colega de trabalho. Gente que hoje paga caro no pão diet do mercado, ou simplesmente desistiu de pão.</p>
+  <p>Pão caseiro sem açúcar, feito com farinha integral, é difícil de achar no bairro. <b>Com o Dossiê, você vai fazer esse pão toda semana.</b> Falta só uma coisa para ele também virar renda: saber vender.</p>
+
+  <div class="card">
+    <p style="margin:0">O Dossiê já tem tudo para fazer pão sem açúcar em casa. Nada mudou. Esta página é outro material, para <b>outro objetivo</b>: transformar as fornadas que você já vai fazer em encomendas.</p>
+  </div>
 
   <div class="card oferta">
     <div class="mono" style="color:var(--am)">Padaria Que Vende</div>
     <img src="../img/upsell.jpg" alt="Capa do material Padaria Que Vende" width="260" height="368">
     <ul class="lista">
-      <li><b>30 fichas de venda:</b> os pães do Dossiê com lote, unidade de venda, validade e embalagem</li>
-      <li><b>Planilha de custo e preço:</b> coloca o preço do seu mercado e ela mostra o preço certo e o que sobra</li>
-      <li><b>Semana de produção:</b> pedidos até quarta, forno na quinta, entrega na sexta</li>
-      <li><b>Onde vender e mensagens prontas:</b> status, grupos do bairro, nutricionistas, academias e a resposta para "está caro"</li>
-      <li><b>Rótulo e regras:</b> o "não contém glúten" na etiqueta e o que não pode prometer</li>
-      <li><b>Plano de 30 dias</b> da primeira fornada à primeira lista de clientes</li>
+      <li><b>Saber o preço certo, sem chute:</b> a planilha de custo e preço recebe o preço da farinha no seu mercado e mostra quanto cobrar e quanto sobra por pão</li>
+      <li><b>Saber o que dizer:</b> mensagens prontas para status, grupos do bairro, nutricionistas e academias, e a resposta para "está caro"</li>
+      <li><b>Não perder pão:</b> a semana de produção, com pedidos até quarta, forno na quinta e entrega na sexta</li>
+      <li><b>Vender com segurança:</b> 30 fichas de venda (lote, validade, embalagem), o "não contém glúten" na etiqueta e o que não pode prometer</li>
+      <li><b>Saber por onde começar:</b> um plano de 30 dias, da primeira fornada à primeira lista de clientes</li>
     </ul>
-    <div class="mono cinza">Só nesta página</div>
+    <div class="mono cinza">Só nesta página · não volta na área de membros</div>
     <div class="preco">R$ 37</div>
     <!-- Botões do Gerador de Upsell da Cakto. Oferta R$ 37 (id d2qpkfo), produto Padaria Que Vende. Recusa leva ao downsell. -->
     <cakto-upsell-buttons>
@@ -36,9 +42,13 @@
       <cakto-upsell-reject upsell-reject-url="https://dossiedopao.vitrinyx.com/downsell/">Não, obrigada. Quero fazer pão só para a minha casa.</cakto-upsell-reject>
     </cakto-upsell-buttons>
     <div class="micro">Um clique: entra no mesmo pagamento, sem digitar o cartão de novo.</div>
-    <div class="garantia"><div class="selo">7<span>DIAS</span></div>
-      <div class="cinza" style="font-size:15px"><b style="color:var(--texto)">Risco zero.</b> Se não gostar, pede o reembolso pela plataforma em até 7 dias.</div></div>
   </div>
+
+  <h2>Imagine a sexta-feira.</h2>
+  <p>Os pães saem do forno já com dono. Cada um embalado, com etiqueta e validade, separado pelo nome de quem pediu na quarta. O Pix já caiu. E quem prova pergunta a mesma coisa: <b>"semana que vem tem?"</b></p>
+
+  <div class="card garantia" style="margin-top:0"><div class="selo">7<span>DIAS</span></div>
+    <div class="cinza" style="font-size:15px"><b style="color:var(--texto)">Risco zero.</b> Se não gostar, pede o reembolso pela plataforma em até 7 dias.</div></div>
 
   <details><summary>Preciso ter experiência para vender?</summary><p>Não. Você começa fazendo para a família, como no Dossiê, e só vende o que já deu certo na sua cozinha. O plano de 30 dias mostra o passo a passo.</p></details>
   <details><summary>Quanto eu vou ganhar?</summary><p>Não prometemos valor: depende da sua cidade, do seu preço e de quantas pessoas você alcança. A planilha mostra o custo e o lucro de cada produto para você decidir com números.</p></details>
