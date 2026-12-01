@@ -1,0 +1,33 @@
+/* Páginas do funil (/upsell, /downsell, /obrigado): mesmo visual da página de vendas, versão enxuta. */
+:root { --preto:#0E0A07; --card:rgba(27,20,15,.9); --linha:rgba(255,214,150,.14); --texto:#F5EEE4; --cinza:#B3A898; --am:#FFC93C; --verde:#2E9E6B; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--texto); font: 17px/1.55 'Nunito', system-ui, sans-serif;
+  background: radial-gradient(ellipse 130% 55% at 50% 112%, rgba(233,130,40,.35), transparent 62%), radial-gradient(ellipse 90% 50% at 50% -10%, rgba(120,62,24,.35), transparent 70%), var(--preto) fixed; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+.passo { background: var(--am); color: #111; text-align: center; font-weight: 900; font-size: 14px; padding: 9px 12px; }
+.passo b { text-decoration: underline; }
+.mono { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+.kick { color: var(--am); font-weight: 700; margin: 28px 0 8px; }
+h1, h2 { font-family: 'Anton', Impact, sans-serif; font-weight: 400; line-height: 1.05; margin: 0 0 14px; }
+h1 { font-size: 40px; } h2 { font-size: 30px; } h1 em, h2 em { font-style: normal; color: var(--am); }
+p { margin: 0 0 14px; }
+.cinza { color: var(--cinza); }
+.card { background: var(--card); border: 1px solid var(--linha); border-radius: 18px; padding: 20px; margin: 18px 0; }
+.oferta { border-color: rgba(255,201,60,.6); box-shadow: 0 0 60px rgba(255,201,60,.12); text-align: center; }
+.oferta img { width: 62%; max-width: 260px; border-radius: 10px; box-shadow: 0 20px 50px #000; margin: 4px 0 16px; }
+.lista { list-style: none; padding: 0; margin: 0 0 16px; text-align: left; }
+.lista li { padding: 8px 0 8px 30px; border-top: 1px dashed var(--linha); position: relative; }
+.lista li::before { content: "✓"; position: absolute; left: 4px; color: var(--am); font-weight: 900; }
+.de { color: var(--cinza); text-decoration: line-through; font-size: 18px; }
+.preco { font-family: 'Anton', sans-serif; font-size: 54px; line-height: 1; margin: 6px 0; }
+.micro { color: var(--cinza); font-size: 13px; margin-top: 10px; }
+cakto-upsell-buttons { display: block; margin-top: 16px; }
+.garantia { display: flex; gap: 14px; align-items: center; text-align: left; margin-top: 18px; }
+.selo { flex: none; width: 70px; height: 70px; border-radius: 50%; border: 3px solid var(--am); color: var(--am); display: grid; place-content: center; text-align: center; font-family: 'Anton', sans-serif; font-size: 26px; line-height: 1; }
+.selo span { font-size: 10px; letter-spacing: .15em; }
+details { border-top: 1px solid var(--linha); padding: 12px 0; } summary { font-weight: 800; cursor: pointer; }
+details p { margin: 8px 0 0; color: var(--cinza); }
+.passos { counter-reset: p; list-style: none; padding: 0; }
+.passos li { counter-increment: p; padding: 12px 0 12px 48px; position: relative; border-top: 1px dashed var(--linha); }
+.passos li::before { content: counter(p); position: absolute; left: 0; top: 10px; width: 34px; height: 34px; border-radius: 50%; background: var(--am); color: #111; font-weight: 900; display: grid; place-content: center; }
+footer { color: var(--cinza); font-size: 12px; text-align: center; padding: 30px 20px 40px; }

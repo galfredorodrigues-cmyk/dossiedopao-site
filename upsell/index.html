@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Seu Dossiê está liberado · Oferta única</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../funil.css">
+</head>
+<body data-pixel="upsell">
+<div class="passo">Compra aprovada ✓ · Passo 2 de 3: <b>não feche esta página</b></div>
+<div class="wrap">
+  <div class="kick mono">Oferta só desta página</div>
+  <h1>O pão que você vai aprender <em>tem quem compre.</em></h1>
+  <p>Seu Dossiê do Pão já está liberado no seu e-mail. Antes de ir, uma pergunta: quanta gente você conhece que ouviu <b>"corta o pão"</b> e hoje paga caro no pão diet do mercado?</p>
+  <p class="cinza">Pão caseiro sem açúcar, feito com farinha integral, é difícil de achar no bairro. Você está a uma fornada de ter um.</p>
+
+  <div class="card oferta">
+    <div class="mono" style="color:var(--am)">Padaria Que Vende</div>
+    <img src="../img/upsell.jpg" alt="Capa do material Padaria Que Vende" width="260" height="368">
+    <ul class="lista">
+      <li><b>30 fichas de venda:</b> os pães do Dossiê com lote, unidade de venda, validade e embalagem</li>
+      <li><b>Planilha de custo e preço:</b> coloca o preço do seu mercado e ela mostra o preço certo e o que sobra</li>
+      <li><b>Semana de produção:</b> pedidos até quarta, forno na quinta, entrega na sexta</li>
+      <li><b>Onde vender e mensagens prontas:</b> status, grupos do bairro, nutricionistas, academias e a resposta para "está caro"</li>
+      <li><b>Rótulo e regras:</b> o "não contém glúten" na etiqueta e o que não pode prometer</li>
+      <li><b>Plano de 30 dias</b> da primeira fornada à primeira lista de clientes</li>
+    </ul>
+    <div class="mono cinza">Só nesta página</div>
+    <div class="preco">R$ 37</div>
+    <!-- Botões do Gerador de Upsell da Cakto. Trocar OFERTA_UPSELL pelo id da oferta de R$ 37 depois de cadastrar o produto. Recusa leva ao downsell. -->
+    <cakto-upsell-buttons>
+      <cakto-upsell-accept bg-color="#FFC93C" text-color="#111111" upsell-accept-url="members_area" offer-id="OFERTA_UPSELL" app-base-url="https://app.cakto.com.br" offer-type="upsell" upsell-reject-url="https://dossiedopao.vitrinyx.com/downsell/">SIM, QUERO A PADARIA QUE VENDE →</cakto-upsell-accept>
+      <cakto-upsell-reject upsell-reject-url="https://dossiedopao.vitrinyx.com/downsell/">Não, obrigada. Quero fazer pão só para a minha casa.</cakto-upsell-reject>
+    </cakto-upsell-buttons>
+    <div class="micro">Um clique: entra no mesmo pagamento, sem digitar o cartão de novo.</div>
+    <div class="garantia"><div class="selo">7<span>DIAS</span></div>
+      <div class="cinza" style="font-size:15px"><b style="color:var(--texto)">Risco zero.</b> Se não gostar, pede o reembolso pela plataforma em até 7 dias.</div></div>
+  </div>
+
+  <details><summary>Preciso ter experiência para vender?</summary><p>Não. Você começa fazendo para a família, como no Dossiê, e só vende o que já deu certo na sua cozinha. O plano de 30 dias mostra o passo a passo.</p></details>
+  <details><summary>Quanto eu vou ganhar?</summary><p>Não prometemos valor: depende da sua cidade, do seu preço e de quantas pessoas você alcança. A planilha mostra o custo e o lucro de cada produto para você decidir com números.</p></details>
+  <details><summary>Já paguei o Dossiê. Vou pagar de novo?</summary><p>Não. O Dossiê já está pago e liberado. Os R$ 37 são só pela Padaria Que Vende, se você quiser.</p></details>
+</div>
+<footer>Dossiê do Pão · Material educativo de receitas e vendas. Não substitui orientação médica, nutricional ou jurídica.<br>Pagamento processado pela Cakto.</footer>
+<script src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+<script src="../pixel.js"></script>
+</body>
+</html>

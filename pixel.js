@@ -27,7 +27,9 @@ var PAO_PIXEL_ID = "2350195559105001";
 
   // Cada página diz o que é em <body data-pixel="vendas|upsell|downsell">.
   var info = {
-    vendas: { content_name: "Dossiê do Pão", value: 14.90 }
+    vendas: { content_name: "Dossiê do Pão", value: 14.90 },
+    upsell: { content_name: "Padaria Que Vende (upsell)", value: 37 },
+    downsell: { content_name: "Fichas de Venda (downsell)", value: 19.90 }
   }[document.body.getAttribute("data-pixel")];
   if (info) fbq("track", "ViewContent", { content_name: info.content_name, value: info.value, currency: "BRL" });
 
