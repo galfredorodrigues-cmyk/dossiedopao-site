@@ -21,6 +21,11 @@
     <img src="../img/presente-primeira-fornada.jpg" alt="Presente grátis: Primeira Fornada Sem Erro, PDF de 5 páginas. Toque para baixar." width="1200" height="630">
   </a>
   <p class="micro" style="text-align:center;margin:0 0 26px">Toque na imagem e o PDF baixa na hora. Depois volte aqui: tem mais uma coisa para você.</p>
+  <!-- VSL do upsell (roteiros/vsl-pao-upsell.md, composição vsl-pao-upsell-16x9) -->
+  <div class="vsl-caixa">
+    <video id="vsl-video" src="../vsl-upsell.mp4" poster="../img/vsl-upsell-capa.jpg" playsinline muted autoplay loop preload="metadata" aria-label="Vídeo: o pão que você vai fazer tem quem compre"></video>
+    <button class="som" id="vsl-som" type="button">🔊 Toque para ouvir</button>
+  </div>
   <h1>Você conhece alguém que também ouviu <em>"corta o pão"</em>?</h1>
   <p>Um vizinho, uma tia, um colega de trabalho. Gente que hoje paga caro no pão diet do mercado, ou simplesmente desistiu de pão.</p>
   <p>Pão caseiro sem açúcar, feito com farinha integral, é difícil de achar no bairro. <b>Com o Dossiê, você vai fazer esse pão toda semana.</b> Falta só uma coisa para ele também virar renda: saber vender.</p>
@@ -62,5 +67,11 @@
 <footer>Dossiê do Pão · Material educativo de receitas e vendas. Não substitui orientação médica, nutricional ou jurídica.<br>Pagamento processado pela Cakto.</footer>
 <script src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
 <script src="../pixel.js"></script>
+<script>
+  // VSL: começa muda (autoplay só é permitido assim); o toque volta ao início com som
+  var vsl = document.getElementById("vsl-video"), som = document.getElementById("vsl-som");
+  som.addEventListener("click", function () { vsl.muted = false; vsl.loop = false; vsl.currentTime = 0; vsl.play(); som.hidden = true; });
+  vsl.addEventListener("click", function () { if (vsl.muted) som.click(); else if (vsl.paused) vsl.play(); else vsl.pause(); });
+</script>
 </body>
 </html>

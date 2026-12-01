@@ -7,6 +7,15 @@ body { margin: 0; color: var(--texto); font: 17px/1.55 'Nunito', system-ui, sans
 .passo { background: var(--am); color: #111; text-align: center; font-weight: 900; font-size: 14px; padding: 9px 12px; }
 .passo b { text-decoration: underline; }
 .progresso { height: 6px; background: rgba(255,201,60,.18); }
+/* VSL do upsell: mesmo padrão da página de vendas (começa muda; o toque volta ao início com som) */
+.vsl-caixa { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000; margin: 6px 0 22px;
+  border: 2px solid rgba(255,201,60,.55); box-shadow: 0 24px 60px rgba(255,140,40,.22), 0 10px 30px rgba(0,0,0,.6); }
+.vsl-caixa video { width: 100%; height: 100%; display: block; object-fit: cover; }
+.som { position: absolute; right: 10px; top: 10px; border: 0; cursor: pointer; white-space: nowrap; background: var(--am); color: #111;
+  font: 900 14px/1 'Nunito', sans-serif; padding: 10px 16px; border-radius: 99px; box-shadow: 0 8px 24px rgba(0,0,0,.5); animation: chama 1.8s ease-out infinite; }
+.som[hidden] { display: none; }
+@keyframes chama { 0% { box-shadow: 0 0 0 0 rgba(255,201,60,.45); } 100% { box-shadow: 0 0 0 16px rgba(255,201,60,0); } }
+@media (prefers-reduced-motion: reduce) { .som { animation: none; } }
 .presente { display: block; margin: 6px 0 10px; border-radius: 16px; transition: transform .15s; }
 .presente img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: 0 0 0 2px rgba(255,201,60,.5), 0 18px 50px rgba(0,0,0,.6), 0 0 60px rgba(255,201,60,.18); }
 .presente:hover, .presente:active { transform: scale(1.015); }
