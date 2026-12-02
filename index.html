@@ -287,7 +287,7 @@
   .assina { font: 13px/1.4 system-ui, sans-serif; color: #6B6B6B; border-top: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 9px 0; margin: 0 0 18px; }
   .assina b { color: #111; }
   .hero { text-align: left; padding-top: 22px; }
-  .hero .sub { font-size: 21px; color: #333; margin: 0 0 18px; font-style: italic; }
+  .hero .sub { font-size: 21px; color: #333; margin: 0 0 18px; }
   .hero .selos, .hero .confia { justify-content: flex-start; }
   @media (min-width: 900px) { .hero .wrap { max-width: 700px; display: block; } .hero .btn { margin: 0 auto; } }
   /* vídeo como foto da matéria */
@@ -361,18 +361,18 @@
   /* 02/12: sem emojis (no celular viram figurinhas coloridas) */
   .pilares { counter-reset: pl; }
   .pilar .ico, .momento > span { display: none; }
-  .pilar h3::before { counter-increment: pl; content: counter(pl, decimal-leading-zero); display: block; font: 800 12px/1 system-ui, sans-serif; letter-spacing: .12em; color: #15803D; margin-bottom: 8px; }
+  .pilar h3::before { counter-increment: pl; content: counter(pl, decimal-leading-zero); display: block; font: 800 12px/1 system-ui, sans-serif; letter-spacing: .12em; color: #111; margin-bottom: 8px; }
   .momento { align-items: flex-start; }
   .momento::before { content: ""; flex: none; width: 22px; height: 22px; margin-top: 4px; border-radius: 50%;
-    background: #15803D url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat; }
-  /* ✓ da página no verde dos botões */
-  .seguro span::before, .confia span::before, .lista.sim li::before, .vs .depois li small::before, .item .ok2 { color: #15803D; }
+    background: #111 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat; }
+  /* verde só no que é clicável; ✓ e números em preto */
+  .seguro span::before, .confia span::before, .lista.sim li::before, .vs .depois li small::before, .item .ok2 { color: #111; }
   /* jeito de matéria: letra capitular na abertura */
   #entenda .cena::first-letter { float: left; font: 700 66px/.82 var(--serif); margin: 7px 10px 0 0; color: #111; }
   @media (max-width: 480px) { .hero .sub { font-size: 17.5px; line-height: 1.6; } }
   /* restos da fonte antiga (Anton) e FAQ */
   .niveis .n, .forninho b.n { font-family: var(--serif); font-weight: 700; }
-  .niveis .n { color: #15803D; }
+  .niveis .n { color: #111; }
   summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; line-height: 1.35; }
   summary::-webkit-details-marker { display: none; }
   summary::after { float: none; flex: none; font: 700 22px/1 system-ui, sans-serif; color: #15803D; }
