@@ -341,6 +341,18 @@
   .fixo .trilho { background: #EEE; } .fixo .trilho i { background: #111; } .fixo .trilho i::after { display: none; }
   .fixo .etapa { color: #333; } .fixo .etapa b { color: #111; }
   .fixo .ir { background: #111; color: #fff; }
+  /* 02/12: botões de ação em verde (#15803D: texto branco com contraste 5:1), play verde */
+  .btn, .fixo .ir { background: #15803D; color: #fff; box-shadow: 0 4px 0 #0E5A2B; }
+  .btn:hover { background: #166534; }
+  .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #0E5A2B; }
+  .btn.btn-leitura { background: #fff; color: #15803D; border: 2px solid #15803D; box-shadow: none; }
+  .play .bola { background: #15803D; color: #fff; }
+  /* 02/12: vídeo logo depois do título, para o play aparecer na primeira tela do celular */
+  .hero .wrap { display: flex; flex-direction: column; }
+  .hero .wrap > * { order: 2; }
+  .hero .kick, .hero h1, .hero .assina { order: 0; }
+  .hero #vsl { order: 1; }
+  .hero .kick { align-self: flex-start; }
   [aria-label="Aviso de cookies"] { background: #111 !important; color: #fff !important; border-color: #111 !important; }
   [aria-label="Aviso de cookies"] button { background: #fff !important; color: #111 !important; }
   @media (max-width: 480px) { body { font-size: 18px; } .hero .sub { font-size: 19px; } .btn { font-size: 16px; box-shadow: none; } }
