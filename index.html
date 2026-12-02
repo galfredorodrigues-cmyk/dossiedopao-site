@@ -513,15 +513,17 @@
   var CTA_SEG = 58.5; // segundo em que a VSL diz "Clica no botão aqui embaixo"
   function px(nome, dados) { if (window.fbq) fbq("trackCustom", nome, dados); }
   play.addEventListener("click", function () { vsl.play(); });
-  vsl.addEventListener("click", function () { if (vsl.paused) vsl.play(); else vsl.pause(); });
+  // no fim o vídeo mostra "Clique no botão abaixo" desenhado no meio: tocar no vídeo leva ao checkout, não pausa
+  vsl.addEventListener("click", function () { if (!cta.hidden) cta.click(); else if (vsl.paused) vsl.play(); else vsl.pause(); });
   vsl.addEventListener("play", function () { play.hidden = true; if (!vsl.dataset.viu) { vsl.dataset.viu = 1; px("VslPlay"); } });
   vsl.addEventListener("pause", function () { if (vsl.ended) return; play.querySelector("b").textContent = "Continuar assistindo"; play.hidden = false; });
-  vsl.addEventListener("ended", function () { play.querySelector("b").textContent = "Assistir de novo"; play.hidden = false; cta.hidden = false; px("VslProgresso", { pct: 100 }); });
+  // sem a capa "Assistir de novo" por cima: o último quadro (botão desenhado) fica à vista e clicável
+  vsl.addEventListener("ended", function () { cta.hidden = false; vsl.style.cursor = "pointer"; px("VslProgresso", { pct: 100 }); });
   var marcos = [25, 50, 75];
   vsl.addEventListener("timeupdate", function () {
     var pct = vsl.currentTime / vsl.duration * 100;
     while (marcos.length && pct >= marcos[0]) px("VslProgresso", { pct: marcos.shift() });
-    if (vsl.currentTime >= CTA_SEG) cta.hidden = false;
+    if (vsl.currentTime >= CTA_SEG) { cta.hidden = false; vsl.style.cursor = "pointer"; }
   });
   // rodapé: barra enche conforme a leitura; some enquanto a oferta está na tela
   var fixo = document.getElementById("fixo"), lido = document.getElementById("lido"), etapa = document.getElementById("etapa"), oferta = document.getElementById("oferta");
