@@ -9,9 +9,13 @@ var PAO_PIXEL_ID = "2350195559105001";
       var aviso = document.createElement("div");
       aviso.setAttribute("role", "region");
       aviso.setAttribute("aria-label", "Aviso de cookies");
-      aviso.style.cssText = "position:fixed;left:12px;right:12px;bottom:76px;z-index:50;max-width:560px;margin:0 auto;background:#1B140F;color:#F5EEE4;border:1px solid rgba(255,214,150,.25);border-radius:12px;padding:12px 14px;font:14px/1.4 Nunito,system-ui,sans-serif;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)";
-      aviso.innerHTML = '<span style="flex:1">Usamos cookies e o pixel da Meta para medir visitas e melhorar anúncios.</span><button type="button" style="background:#FFC93C;color:#111;border:0;border-radius:8px;padding:8px 14px;font-weight:900;cursor:pointer">Ok</button>';
-      aviso.querySelector("button").onclick = function () { try { localStorage.setItem("pao-cookies", "1"); } catch (e) {} aviso.remove(); };
+      // fino, no pé da tela; some no Ok ou quando a pessoa rola (aí a barra de leitura ocupa o pé)
+      aviso.style.cssText = "position:fixed;left:8px;right:8px;bottom:8px;z-index:50;max-width:560px;margin:0 auto;background:#1B140Fee;color:#F5EEE4;border:1px solid rgba(255,214,150,.2);border-radius:10px;padding:6px 6px 6px 12px;font:12.5px/1.3 Nunito,system-ui,sans-serif;display:flex;gap:10px;align-items:center";
+      aviso.innerHTML = '<span style="flex:1">Usamos cookies e o pixel da Meta para medir visitas.</span><button type="button" style="background:#FFC93C;color:#111;border:0;border-radius:7px;padding:6px 12px;font-weight:900;cursor:pointer">Ok</button>';
+      var fecha = function () { try { localStorage.setItem("pao-cookies", "1"); } catch (e) {} aviso.remove(); removeEventListener("scroll", rolou); };
+      var rolou = function () { if (scrollY > 400) fecha(); };
+      aviso.querySelector("button").onclick = fecha;
+      addEventListener("scroll", rolou, { passive: true });
       document.body.appendChild(aviso);
     }
   } catch (e) {}
