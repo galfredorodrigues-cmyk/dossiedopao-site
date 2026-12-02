@@ -261,17 +261,100 @@
   @media (max-width: 420px) { .pilares, .duas { grid-template-columns: 1fr; } .galeria { grid-template-columns: repeat(3, 1fr); }
     .compara { font-size: 12.5px; } .compara th, .compara td { padding: 9px 6px; } .compara th { font-size: 9.5px; } }
 </style>
+<!-- TEMA ARTIGO (02/12): mesma página, visual de matéria em preto e branco. Para voltar ao tema escuro, apague este <style>. -->
+<style>
+  :root { --preto:#fff; --card:#fff; --linha:#E2E2E2; --texto:#1A1A1A; --cinza:#5C5C5C; --am:#111; --am2:#111; --serif: Georgia, 'Times New Roman', serif; }
+  body { background: #fff; color: #1A1A1A; font: 19px/1.7 var(--serif); }
+  .forno, .faixa { display: none; }
+  b, strong, .vs .depois li, .compara th:last-child, .compara td:last-child { color: #111; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.18; letter-spacing: -.01em; color: #111; }
+  h1 { font-size: clamp(32px, 7.4vw, 46px); }
+  h2 { font-size: clamp(26px, 5.6vw, 34px); margin-top: 6px; }
+  h3 { font-size: 21px; }
+  h1 em, h2 em { font-style: italic; color: #111; font-weight: 400; }
+  .wrap { max-width: 700px; }
+  section { padding: 30px 0; border-top: 0; }
+  .mono { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: .08em; font-size: 11.5px; }
+  .kick { color: #111; border-top: 3px solid #111; display: inline-block; padding-top: 6px; }
+  .cinza, .ilustra, .galeria figcaption { color: #6B6B6B; }
+  p, li { color: #1A1A1A; }
+  /* cabeçalho de matéria */
+  .aviso-topo { background: #fff; color: #111; font: 700 12px/1.3 system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid #E2E2E2; }
+  .barra { background: #fff; backdrop-filter: none; border-bottom: 3px double #111; }
+  .barra .wrap { color: #111; font-weight: 700; }
+  .barra .publi { border: 1px solid #111; padding: 2px 7px; font-size: 10px; }
+  .barra b { color: #111; }
+  .assina { font: 13px/1.4 system-ui, sans-serif; color: #6B6B6B; border-top: 1px solid #E2E2E2; border-bottom: 1px solid #E2E2E2; padding: 9px 0; margin: 0 0 18px; }
+  .assina b { color: #111; }
+  .hero { text-align: left; padding-top: 22px; }
+  .hero .sub { font-size: 21px; color: #333; margin: 0 0 18px; font-style: italic; }
+  .hero .selos, .hero .confia { justify-content: flex-start; }
+  @media (min-width: 900px) { .hero .wrap { max-width: 700px; display: block; } .hero .btn { margin: 0 auto; } }
+  /* vídeo como foto da matéria */
+  .vsl-caixa { border: 1px solid #D0D0D0; border-radius: 2px; box-shadow: none; margin: 6px auto 8px; }
+  .play { background: rgba(0,0,0,.35); }
+  .play .bola { background: #fff; color: #111; animation: none; }
+  .play b, .play small { color: #fff; }
+  .selo { border: 1px solid #CFCFCF; border-radius: 2px; color: #333; }
+  /* botões: pretos, sem brilho nem pulso */
+  .btn, .btn.btn-leitura { background: #111; color: #fff; font: 800 18px/1.15 system-ui, -apple-system, 'Segoe UI', sans-serif; border-radius: 4px; box-shadow: none; animation: none; letter-spacing: .02em; }
+  .btn::after { display: none; }
+  .btn:active { box-shadow: none; }
+  .btn b { color: #fff; }
+  .btn.btn-leitura { background: #fff; color: #111; border: 2px solid #111; }
+  .seguro span::before, .confia span::before, .lista.sim li::before, .vs .depois li small::before { color: #111; }
+  .confia, .seguro { color: #5C5C5C; }
+  /* blocos: sem cartões escuros, só fios */
+  .revela, .pilar, .passo, .momento, .niveis li, .bonus, .lista, .forninho, details, .depo { background: #fff; border: 1px solid #E2E2E2; border-radius: 3px; }
+  .revela { border-left: 4px solid #111; }
+  .revela .ok, .carimbo { border-color: #111; color: #111; }
+  .revela .fonte { color: #777; }
+  .pilar h3, .niveis .n, .bonus .tag, .forninho b.n, .item .ok2, summary::after { color: #111; }
+  .pilar p, .passo p, .bonus p, details p, .forninho p, .ponte p { color: #333; }
+  .passo::before { background: #111; color: #fff; border-radius: 3px; font-family: var(--serif); }
+  .mesa { background: #F6F6F4; border: 0; border-left: 4px solid #111; border-radius: 0; }
+  .ponte { background: #F6F6F4; border: 0; border-radius: 3px; }
+  .vs > div, .vs .antes, .vs .depois { background: #fff; border: 1px solid #E2E2E2; }
+  .vs .depois { border: 2px solid #111; }
+  .vs .antes h3, .vs .antes li { color: #6B6B6B; } .vs .depois h3 { color: #111; }
+  .vs li small { color: #777; }
+  .fotos img, .foto-larga, .galeria img, .kit { border-radius: 2px; border: 1px solid #E2E2E2; }
+  .forninho .massa path:first-child { fill: #C9C9C9; } .forninho rect { fill: #111; } .forninho .fumaca { stroke: #999; }
+  /* oferta e garantia */
+  .oferta { background: #fff; border: 2px solid #111; border-radius: 4px; box-shadow: none; }
+  .item, .item.principal { background: #fff; border-color: #E2E2E2; }
+  .item.principal { border-color: #111; }
+  .item .tag2 { background: #111; color: #fff; }
+  .item small, .parcelas { color: #555; }
+  .preco { font-family: var(--serif); color: #111; } .preco .vezes, .parcelas b { color: #111; }
+  .por-receita { background: #F6F6F4; border: 1px dashed #111; color: #111; }
+  .oferta a[href^="https://wa.me"] { color: #111 !important; text-decoration: underline; }
+  .oferta p[style] { color: #555 !important; }
+  .garantia { background: #F6F6F4; border: 0; border-radius: 3px; }
+  .selo7 circle { stroke: #111; fill: none; } .selo7 text { fill: #111; }
+  .garantia-oferta { color: #333; }
+  #oferta ~ section a[href^="https://wa.me"] span[style] { color: #555 !important; }
+  #oferta ~ section a[href^="https://wa.me"] b[style] { color: #111 !important; }
+  footer { color: #777; border-top: 1px solid #E2E2E2; }
+  /* barra de leitura no pé */
+  .fixo { background: rgba(255,255,255,.97); border-top: 1px solid #DDD; }
+  .fixo .trilho { background: #EEE; } .fixo .trilho i { background: #111; } .fixo .trilho i::after { display: none; }
+  .fixo .etapa { color: #333; } .fixo .etapa b { color: #111; }
+  .fixo .ir { background: #111; color: #fff; }
+  @media (max-width: 480px) { body { font-size: 18px; } .hero .sub { font-size: 19px; } .btn { font-size: 16px; box-shadow: none; } }
+</style>
 </head>
 <body data-pixel="vendas">
 <div class="aviso-topo">Para quem tem diabetes ou cozinha para quem tem</div>
 <div class="forno" aria-hidden="true"><div class="brasa"></div><i class="vapor v1"></i><i class="vapor v2"></i><i class="vapor v3"></i><canvas id="farelos"></canvas></div>
 
-<div class="barra"><div class="wrap mono"><span>Arquivo 01 · Confidencial</span><span><b>●</b> Dossiê do Pão</span></div></div>
+<div class="barra"><div class="wrap mono"><span class="publi">Publicidade</span><span>Dossiê do Pão · Cozinha sem açúcar</span></div></div>
 
 <!-- ATENÇÃO -->
 <header class="hero"><div class="wrap">
   <div class="mono kick">Pão caseiro · Sem açúcar · 50 receitas</div>
   <h1>Diabetes tirou o pão da sua mesa? <em>Ele pode voltar, sem açúcar e feito em casa.</em></h1>
+  <div class="assina">Por <b>Equipe Dossiê do Pão</b> · Leitura de 4 min</div>
   <p class="sub">Com 1 mix caseiro de <b>farinha integral, grão-de-bico e fibras</b>, comprado no mercado comum, você faz pão macio, com casquinha e sem açúcar.<span class="so-pc"> E ainda sem glúten e sem lactose, para <b>a família inteira comer o mesmo pão</b>.</span></p>
   <div id="vsl"><div class="vsl-caixa">
     <!-- src e capa escolhidos no script: 4:5 no celular, 16:9 no computador -->
