@@ -370,6 +370,13 @@
   /* jeito de matéria: letra capitular na abertura */
   #entenda .cena::first-letter { float: left; font: 700 66px/.82 var(--serif); margin: 7px 10px 0 0; color: #111; }
   @media (max-width: 480px) { .hero .sub { font-size: 17.5px; line-height: 1.6; } }
+  /* restos da fonte antiga (Anton) e FAQ */
+  .niveis .n, .forninho b.n { font-family: var(--serif); font-weight: 700; }
+  .niveis .n { color: #15803D; }
+  summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; line-height: 1.35; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { float: none; flex: none; font: 700 22px/1 system-ui, sans-serif; color: #15803D; }
+  a[href^="https://wa.me"] b { white-space: nowrap; }
   [aria-label="Aviso de cookies"] { background: #111 !important; color: #fff !important; border-color: #111 !important; }
   [aria-label="Aviso de cookies"] button { background: #fff !important; color: #111 !important; }
   @media (max-width: 480px) { body { font-size: 18px; } .hero .sub { font-size: 19px; } .btn, .ponte .btn { font-size: 17px; padding: 18px 14px; box-shadow: 0 4px 0 #0E5A2B; } .btn.btn-leitura { box-shadow: none; } }
