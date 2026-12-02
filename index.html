@@ -350,12 +350,17 @@
   /* 02/12: vídeo logo depois do título, para o play aparecer na primeira tela do celular */
   .hero .wrap { display: flex; flex-direction: column; }
   .hero .wrap > * { order: 2; }
-  .hero .kick, .hero h1, .hero .assina { order: 0; }
+  .hero .wrap > .kick, .hero .wrap > h1, .hero .wrap > .assina { order: 0; }
+  .hero .wrap > .sub { margin-top: 6px; }
+  /* botões mais altos e cheios no celular; rodapé com a mesma fonte dos botões */
+  .btn, .ponte .btn { border-radius: 10px; padding: 19px 16px; font-size: 18px; letter-spacing: .03em; }
+  .btn small { font-weight: 600; opacity: .9; }
+  .fixo .ir { font: 800 14px/1 system-ui, -apple-system, 'Segoe UI', sans-serif; border-radius: 8px; padding: 11px 16px; box-shadow: 0 3px 0 #0E5A2B; }
   .hero #vsl { order: 1; }
   .hero .kick { align-self: flex-start; }
   [aria-label="Aviso de cookies"] { background: #111 !important; color: #fff !important; border-color: #111 !important; }
   [aria-label="Aviso de cookies"] button { background: #fff !important; color: #111 !important; }
-  @media (max-width: 480px) { body { font-size: 18px; } .hero .sub { font-size: 19px; } .btn { font-size: 16px; box-shadow: none; } }
+  @media (max-width: 480px) { body { font-size: 18px; } .hero .sub { font-size: 19px; } .btn, .ponte .btn { font-size: 17px; padding: 18px 14px; box-shadow: 0 4px 0 #0E5A2B; } .btn.btn-leitura { box-shadow: none; } }
 </style>
 </head>
 <body data-pixel="vendas">
